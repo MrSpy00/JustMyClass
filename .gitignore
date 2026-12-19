@@ -40,3 +40,9 @@ pnpm-debug.log*
 *.sw?
 Thumbs.db
 .DS_Store
+
+# Added by repository hygiene pass
+coverage/
+__pycache__/
+*.pyc
+*.tsbuildinfo
